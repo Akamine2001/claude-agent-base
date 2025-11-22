@@ -1,0 +1,40 @@
+{
+  "name": "claude-agent-base",
+  "version": "1.0.0",
+  "description": "A foundational TypeScript library for building Claude AI agents with enhanced callbacks and security features",
+  "type": "module",
+  "main": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./sanitize": "./src/sanitize.ts"
+  },
+  "scripts": {
+    "test:basic": "bun run tests/test-basic.ts",
+    "test:parallel": "bun run tests/test-parallel.ts",
+    "test:parallel-streaming": "bun run tests/test-parallel-streaming.ts",
+    "test:callbacks": "bun run tests/test-callbacks.ts",
+    "test": "bun run test:basic && bun run test:parallel && bun run test:parallel-streaming"
+  },
+  "keywords": [
+    "claude",
+    "anthropic",
+    "agent",
+    "sdk",
+    "ai",
+    "typescript",
+    "bun",
+    "mcp"
+  ],
+  "author": "Akamine2001",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.1.50"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "bun": ">=1.2.0"
+  }
+}

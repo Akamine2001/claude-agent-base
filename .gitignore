@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+bun.lock
+
+# Test outputs
+tests/output/
+
+# Build
+dist/
+
+# IDE
+.DS_Store
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
